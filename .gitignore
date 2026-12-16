@@ -4,3 +4,6 @@ dataset/
 node_modules/
 .vercel/
 tokens.txt
+
+.vercel
+.env*

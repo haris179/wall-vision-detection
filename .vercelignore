@@ -1,0 +1,11 @@
+.env
+dataset
+dataset/
+*.zip
+node_modules
+node_modules/
+.vercel
+.vercel/
+tokens.txt
+.git
+.git/
