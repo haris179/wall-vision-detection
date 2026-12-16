@@ -1,0 +1,6 @@
+.env
+dataset/
+*.zip
+node_modules/
+.vercel/
+tokens.txt

@@ -1,0 +1,19 @@
+{
+  "name": "wall-vision-detection",
+  "version": "1.0.0",
+  "description": "Full-stack Node.js web app for detecting concrete wall cracks using TensorFlow.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.22.0",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "sharp": "^0.33.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
